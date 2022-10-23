@@ -1,0 +1,26 @@
+Welcome to the __Paul & Gege__ chess_game wiki!
+
+Expression du besoin
+--------------------
+
+Jeu d'échecs standard :  
+
+.Bulleted
+* Un plateau
+* 2 Joueurs (blancs vs noirs)
+* 32 pièces (16 pièces par joueurs)
+* Chaque pièce possède un nombre de mouvements définis
+* Le jeu est terminé lorsque l'un des deux joueurs a mis l'autre "echec et mat" :  
+  - Un joueur est échec et mat lorsque son roi n'a plus de mouvement possible
+* Les blancs commencent toujours
+* Les mouvements spéciaux (promotion, rock) sont à prendre en compte
+* Comptage de points (en fonction des pièces mangées)  
+
+Maquette échiquier (pour l'UI)
+
+Règles de Gestion  
+-----------------  
+RG : Les blancs commencent toujours la partie
+RG : Chaque joueur joue à tour de rôle 
+RG : Il faut pouvoir afficher les mouvements possibles pour une pièce donnée à une position
+
